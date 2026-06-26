@@ -1,55 +1,102 @@
 .task-heading{
     color:hsl(39, 100%, 45%);
-    margin-left:50px;
+    margin-left:5%;
+    font-size:clamp(2rem, 4vw, 3rem);
     white-space: nowrap;
+}
 
-}
 .input-task-div{
-    height:100vh;
-    width:50%;
-    
+    min-height:100vh;
+    width:100%;
+    max-width:500px;
+    padding:20px;
+    box-sizing:border-box;
 }
-.task-div,.options-div{
-    margin-left:20px;
+
+.task-div,
+.options-div{
+    margin-left:0;
+    margin-bottom:20px;
 }
+
 .task-input-element{
-    padding-left:10px;
-    padding-right:100px;
-    padding-top:10px;
-    padding-bottom:10px;
+    width:100%;
+    padding:12px;
+    font-size:1rem;
+    box-sizing:border-box;
 }
+
 .options-element{
-     padding-left:10px;
-    padding-right:160px;
-    padding-top:10px;
-    padding-bottom:10px;
-    font-weight: bold;
+    width:100%;
+    padding:12px;
+    font-size:1rem;
+    font-weight:bold;
+    box-sizing:border-box;
 }
+
 .add-btn-div{
     margin-top:30px;
-    margin-left:120px;
-    
-
+    display:flex;
+    justify-content:center;
 }
-
-
-
-
-
 
 p{
     color:white;
 }
+
 button{
     color:white;
-    background-color: hsl(39, 100%, 50%);
-    padding:5px 15px;
+    background-color:hsl(39,100%,50%);
+    padding:10px 20px;
+    border:none;
     border-radius:10px;
-    white-space: nowrap;
+    cursor:pointer;
+    font-size:1rem;
+    white-space:nowrap;
+}
+
+button:hover{
+    background-color:hsl(39,100%,40%);
+    box-shadow:1px 1px 5px grey;
+    transition:0.3s;
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width:768px){
+
+.task-heading{
+    text-align:center;
+    margin-left:0;
+}
+
+.input-task-div{
+    max-width:100%;
+    padding:15px;
+}
+
+button{
+    width:100%;
+}
 
 }
-button:hover{
-    background-color: hsl(39,100%,40%);
-    transition: ease;
-    box-shadow: 1px 1px 2px grey;
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:480px){
+
+.task-heading{
+    font-size:2rem;
+}
+
+.task-input-element,
+.options-element{
+    font-size:0.9rem;
+    padding:10px;
+}
+
+button{
+    font-size:0.9rem;
+}
+
 }
