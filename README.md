@@ -76,14 +76,8 @@ http://localhost:5173
 
 ## 📸 Screenshots
 
-Add screenshots of your application here.
-
-Example:
-
-- Home Page
-- Adding a Note
-- Category Filtering
-
+![Home Page](./screenshots/home.png)
+![Add Task](./screenshots/add-task.png)
 ## 📚 What I Learned
 
 While building this project, I learned:
