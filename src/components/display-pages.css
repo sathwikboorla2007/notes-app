@@ -1,0 +1,77 @@
+.display-div{
+    background-color:  hsl(0, 0%, 10%) ;
+    border:5px solid rgb(30, 29, 29);
+    height:100vh;
+    width:170vh;
+
+}
+.heading-tag{
+    margin-left:25px;
+    color:white;
+    font-size:20px;
+}
+
+
+
+body{
+    background-color:#000;
+    color:white;
+}
+
+.task-tag{
+    background-color:#f5aa4c;
+    color:black;
+    padding:6px 15px;
+    border-radius:30px;
+    font-weight:bold;
+}
+.tags-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-around;
+    gap:25px;
+    margin-left:10px;
+    background-color: hsl(0, 0%, 15%);
+    padding:10px 3px;
+    border-radius: 10px ;
+}
+
+
+.tag-btn{
+    padding:4px 16px;
+    border:1px solid white;
+    border-radius:9999px;
+    
+    color:rgb(34, 32, 32);
+    cursor:pointer;
+    font-weight: bold;
+}
+
+
+
+.tasks-container{
+    width:90%;
+    margin:auto;
+    margin-left:10px;
+}
+
+.task-card{
+    background-color:#12111a;
+    padding:0px 00px;
+    margin-bottom:15px;
+    margin-top:15px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.task-name{
+    font-size:20px;
+    margin-left:20px;
+}
+.btn-delete{
+color:rgb(22, 22, 22);
+font-weight:bold;
+margin-left:500px;
+}

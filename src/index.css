@@ -1,0 +1,20 @@
+body{
+    background-color: hsl(0, 0%, 20%);
+    margin-top:0px;
+    margin-bottom:0px;
+}
+.vertical-line{
+    width:2px;
+    height:100vh;
+    border:1px solid white;
+    color:white;
+    margin-top:0px;
+    margin-bottom:0px;
+    background-color: white;
+    margin-left: 25px;
+   
+}
+.container{
+    display:flex;
+    flex-direction:row;
+}
